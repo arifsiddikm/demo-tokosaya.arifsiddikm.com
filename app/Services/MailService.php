@@ -15,7 +15,7 @@ class MailService
         $this->mailer->Host       = env('MAIL_HOST', 'smtp.hostinger.com');
         $this->mailer->SMTPAuth   = true;
         $this->mailer->Username   = env('MAIL_USERNAME', 'noreply@arifsiddikm.com');
-        $this->mailer->Password   = env('MAIL_PASSWORD', 'SatuDua345!!');
+        $this->mailer->Password   = env('MAIL_PASSWORD', '');
         $this->mailer->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $this->mailer->Port       = (int) env('MAIL_PORT', 465);
         $this->mailer->CharSet    = 'UTF-8';

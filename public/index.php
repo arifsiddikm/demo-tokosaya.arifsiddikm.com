@@ -3,7 +3,7 @@ use Illuminate\Contracts\Http\Kernel;
 use Illuminate\Http\Request;
 define('LARAVEL_START', microtime(true));
 // PATH KE FOLDER LARAVEL (NON-PUBLIC)
-// $basePath = '/home/u306985438/domains/arifsiddikm.com/public_html/tokosaya.arifsiddikm.com';
+// $basePath = '/home/u306985438/domains/arifsiddikm.com/public_html/demo-tokosaya.arifsiddikm.com';
 // $basePath = '/home/arifsidd/public_html/demo-tokosaya.arifsiddikm.biz.id';
 $basePath = __DIR__.'/../';
 /*
